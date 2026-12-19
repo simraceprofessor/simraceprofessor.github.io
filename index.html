@@ -174,7 +174,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
   <div class="cards">
    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></div><h3>Chefe no rádio</h3><p>Pede combustível, pneus e reparos no próximo pit, pergunta do clima, dos pneus e do piloto à frente. Ele programa o pit sozinho.</p></div>
-   <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Telemetria</h3><p>Sua melhor volta contra a referência, curva por curva: onde você perdeu e onde ganhou tempo, no mapa real da pista.</p></div>
+   <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Telemetria</h3><p>Em cada curva, quanto tempo você perdeu e o que fazer: frear mais tarde, soltar o freio antes, acelerar mais cedo.</p></div>
    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Setup guiado</h3><p>Diga o que o carro faz de errado e ele explica o porquê e sugere até 3 mudanças. Na ACC e no LMU grava o setup pronto.</p></div>
    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Overlays</h3><p>Classificação, relativo, delta, combustível e HUD do rádio por cima do jogo, com transparência e tamanho ajustáveis.</p></div>
   </div>
@@ -190,7 +190,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <p class="lead">Não tem frase decorada: a IA entende a intenção e responde com uma de quatro vozes, duas masculinas e duas femininas.</p>
     <ul>
      <li>Pit pelo rádio no iRacing, ACC, AMS2 e LMU</li>
-     <li>Comenta cada volta: onde você freou cedo, onde acelerou tarde</li>
+     <li>Depois de cada volta, fala as dicas da telemetria curva por curva</li>
      <li>Estratégia de endurance: litros por parada e janela de pit</li>
      <li>Manda mensagens prontas no chat, como “Sorry” e “Good race”</li>
     </ul>
@@ -203,9 +203,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
    <div class="txt">
     <div class="label">Telemetria</div>
     <h2>Veja onde está o tempo perdido</h2>
-    <p class="lead">O mapa da pista vem da própria telemetria. Passe o mouse e veja velocidade, freio, acelerador e marcha em cada ponto.</p>
-    <ul>
-     <li>Grava cada volta sozinho, em todos os jogos</li>
+    <p class="lead">Em cada curva, ele mostra quanto tempo você perdeu e dá uma dica concreta do que mudar. Depois de cada volta, o chefe fala essas dicas no rádio.</p>
+    <div class="syms"><span>Frear 12 m mais tarde</span><span>Pisar mais forte no freio</span><span>Soltar o freio mais cedo</span><span>Mais velocidade no meio da curva</span><span>Acelerar antes</span><span>Carro rolando sem pedal</span></div>
+    <ul style="margin-top:20px">
+     <li>Funciona em todos os simuladores</li>
+     <li>Mapa real da pista: passe o mouse e veja velocidade, freio, acelerador e marcha</li>
+     <li>Grava cada volta sozinho</li>
      <li>Lê .ibt do iRacing, MoTeC da ACC e do AC EVO e a telemetria do LMU</li>
      <li>Play da volta com gráficos sincronizados</li>
     </ul>
