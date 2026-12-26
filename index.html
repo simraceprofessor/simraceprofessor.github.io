@@ -182,7 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  <div class="wrap">
   <div class="head">
    <div class="label">iRacing</div>
-   <h2>O iRacing já funciona</h2>
+   <h2>O iRacing está 100%</h2>
    <p class="lead">Estas são as funções disponíveis no iRacing. O programa ainda está em desenvolvimento e <b>ainda não tem download</b>.</p>
   </div>
   <div class="two"><div class="card"><h3>Chefe no rádio</h3><ul class="nl"><li>Aperte um botão no volante e fale do seu jeito, em português</li><li>Pit por voz: litros de combustível (ou o suficiente para tantas voltas), trocar ou não os pneus, pneu de chuva, reparo rápido e película do para-brisa</li><li>Responde sobre pneus, condição e temperatura da pista, previsão do tempo, posição e pilotos à frente e atrás</li><li>Explica MAP, TC, ABS e balanço de freio e diz o valor atual no seu carro</li><li>Comenta cada volta, avisa volta mais rápida e combustível baixo</li><li>Manda mensagens no chat do jogo quando você pede</li><li>Quatro vozes, e os comandos principais funcionam sem internet</li></ul></div><div class="card"><h3>Telemetria</h3><ul class="nl"><li>Grava suas voltas e lê os arquivos .ibt do iRacing</li><li>Mapa da pista com nomes das curvas e replay da volta</li><li>Onde você ganhou e perdeu tempo, com dica em cada curva</li><li>Volta ideal e trail braking</li></ul></div><div class="card"><h3>Engenheiro de setup</h3><ul class="nl"><li>Conte um ou vários problemas do carro e ele sugere as mudanças</li><li>BMW M4 GT3 EVO e Porsche 911 GT3 Cup (992.2): grava um setup novo na garagem, sem apagar o seu. Só parte dos ajustes (BMW: asa, barras, amortecedor lento, diferencial e balanço de freio; Porsche: asa e barras)</li><li>Nos outros carros e ajustes, ele diz o que mudar e marca ✓ quando você muda na garagem</li><li>Lê o setup carregado e avisa sozinho o que o carro está fazendo depois de algumas voltas</li><li>Vídeos curtos explicando cada ajuste</li></ul></div><div class="card"><h3>Na corrida</h3><ul class="nl"><li>Estratégia de combustível e paradas para corridas longas</li><li>Aviso falado de carro ao lado</li><li>Protesto pelo rádio, com Word dos protestos da corrida</li></ul></div><div class="card"><h3>Overlays</h3><ul class="nl"><li>Classificação (com licença, SR e iRating), Sua corrida, Relativo e Pilotos</li><li>Delta, combustível, rádio e lista de mudanças de setup</li><li>Tamanho automático, prévia da tela do jogo e arraste para onde quiser</li></ul></div></div>
@@ -386,12 +386,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
  const bars=[
   ["Automobilista 2",95,"#ffc233","Aprovado na pista"],
   ["Assetto Corsa Competizione",90,"#ff2d46","Aprovado na pista"],
-  ["iRacing",null,"#4d7dff","✅ Funciona"],
+  ["iRacing",100,"#4d7dff","✅ Funciona"],
   ["Le Mans Ultimate",65,"#a27bff","Próximo teste"],
   ["Assetto Corsa EVO",55,"#20c27a","Próximo teste"],
   ["Instalador Windows",0,"#9aa3ad","Depois dos testes"]
  ];
- document.getElementById("bars").innerHTML=bars.map(b=>b[1]===null?`<div class="bar"><div class="t"><span>${b[0]}</span><em>${b[3]}</em></div></div>`:`<div class="bar"><div class="t"><span>${b[0]} · ${b[1]}%</span><em>${b[3]}</em></div><div class="trk"><i style="width:${b[1]}%;background:${b[1]>=90?"linear-gradient(90deg,#c9a54e,#e3c77a)":"#c9a54e99"}"></i></div></div>`).join("");
+ document.getElementById("bars").innerHTML=bars.map(b=>`<div class="bar"><div class="t"><span>${b[0]} · ${b[1]}%</span><em>${b[3]}</em></div><div class="trk"><i style="width:${b[1]}%;background:${b[1]>=90?"linear-gradient(90deg,#c9a54e,#e3c77a)":"#c9a54e99"}"></i></div></div>`).join("");
 }
 </script>
 </body>
